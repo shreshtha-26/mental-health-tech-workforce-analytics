@@ -61,12 +61,10 @@ This project identifies the key drivers of treatment-seeking behavior and provid
 ## Dashboard Preview
 
 ### Executive Summary Dashboard
-
-![Dashboard Page 1](Workforce Analysis.png)
+![Executive Summary Dashboard](Workforce%20Analysis.png)
 
 ### Predictive Insights Dashboard
-
-![Dashboard Page 2](Predictive Analysis.png)
+![Predictive Insights Dashboard](Predictive%20Analysis.png)
 
 ---
 
